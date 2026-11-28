@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kamran Younus – Software Engineering Manager, Project Manager & Tech Lead | Engineering Leadership, Legacy Modernization, AWS & Cloud-Native, AI-SDLC | Greater Boston, United States">
+  <meta name="keywords" content="Software Engineering Manager, Project Manager, Tech Lead, Engineering Leadership, AWS, Microservices, Java, Spring Boot, AI-SDLC, Distributed Teams, Boston, United States">
+  <title>Kamran Younus | Software Engineering Manager · Project Manager · Tech Lead</title>
+  <meta property="og:title" content="Kamran Younus | Software Engineering Manager · Project Manager · Tech Lead">
+  <meta property="og:description" content="Engineering leadership, legacy modernization, AWS & cloud-native, AI-SDLC. Greater Boston, United States.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0f172a">
+  <!-- Tailwind v3: the page uses slate/cyan colours, slate-950 and opacity classes (bg-white/90), none of which exist in Tailwind 2 -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; }
+    nav { position: sticky; top: 0; z-index: 50; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+    section[id] { scroll-margin-top: 4.5rem; } /* keep headings clear of the sticky nav */
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 45%, #0e7490 100%);
+    }
+    /* Only hide sections when JS is running, so content never stays invisible */
+    .js .section { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .js .section.visible { opacity: 1; transform: translateY(0); }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .js .section { opacity: 1; transform: none; transition: none; }
+      .card:hover, .skill-pill:hover { transform: none; }
+    }
+    .card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12); }
+    .skill-pill { transition: all 0.2s ease; }
+    .skill-pill:hover { transform: scale(1.05); }
+    .timeline-line { position: absolute; left: calc(1.35rem - 1px); top: 0.5rem; bottom: 0.5rem; width: 2px; background: #e2e8f0; }
+    .timeline-dot { position: absolute; left: 0.9rem; top: 0.4rem; width: 0.9rem; height: 0.9rem; border-radius: 9999px; background: #0e7490; border: 3px solid #fff; box-shadow: 0 0 0 2px #0e7490; }
+    #back-to-top { position: fixed; bottom: 24px; right: 24px; z-index: 40; opacity: 0; pointer-events: none; transition: opacity 0.2s ease; }
+    #back-to-top.show { opacity: 1; pointer-events: auto; }
+    a:focus-visible, button:focus-visible { outline: 2px solid #0e7490; outline-offset: 2px; }
+  </style>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- Navigation -->
+  <nav class="bg-white/90 border-b border-slate-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+      <a href="#" class="text-xl font-bold text-slate-900 tracking-tight">Kamran Younus</a>
+      <div class="hidden md:flex space-x-6 text-sm font-medium">
+        <a href="#about" class="text-slate-600 hover:text-cyan-700 transition">About</a>
+        <a href="#experience" class="text-slate-600 hover:text-cyan-700 transition">Experience</a>
+        <a href="#skills" class="text-slate-600 hover:text-cyan-700 transition">Skills</a>
+        <a href="#achievements" class="text-slate-600 hover:text-cyan-700 transition">Impact</a>
+        <a href="#contact" class="text-slate-600 hover:text-cyan-700 transition">Contact</a>
+      </div>
+      <button id="menu-toggle" class="md:hidden text-sm font-semibold text-cyan-700 px-2 py-1" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation">Menu ☰</button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white">
+      <div class="max-w-6xl mx-auto px-4 py-2 flex flex-col text-sm font-medium">
+        <a href="#about" class="py-2 text-slate-700 hover:text-cyan-700">About</a>
+        <a href="#experience" class="py-2 text-slate-700 hover:text-cyan-700">Experience</a>
+        <a href="#skills" class="py-2 text-slate-700 hover:text-cyan-700">Skills</a>
+        <a href="#achievements" class="py-2 text-slate-700 hover:text-cyan-700">Impact</a>
+        <a href="#contact" class="py-2 text-slate-700 hover:text-cyan-700">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero text-white py-20 md:py-28">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <p class="text-cyan-300 font-medium tracking-wide uppercase text-sm mb-3">Greater Boston, United States · Remote-Friendly</p>
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-3 leading-tight">
+        Kamran Younus
+      </h1>
+      <p class="text-xl md:text-3xl font-bold text-cyan-200 mb-5">Software Engineering Manager <span class="text-cyan-400">·</span> Project Manager <span class="text-cyan-400">·</span> Tech Lead</p>
+      <p class="text-xl md:text-2xl text-slate-200 font-medium mb-6 max-w-3xl mx-auto">
+        Engineering Leadership · People Development · Legacy Modernization · AWS & Cloud-Native · AI-SDLC
+      </p>
+      <p class="text-lg text-slate-300 max-w-2xl mx-auto mb-10">
+        19 years in software engineering · 5+ years leading Agile teams of up to 15 engineers. Building teams that own the health, reliability, security, and customer experience of the platforms they ship.
+      </p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="#contact" class="px-8 py-3.5 bg-white text-slate-900 font-semibold rounded-lg shadow-lg hover:bg-slate-100 transition">
+          Get in Touch
+        </a>
+        <a href="#experience" class="px-8 py-3.5 border-2 border-white/40 text-white font-semibold rounded-lg hover:bg-white/10 transition">
+          View Experience
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section py-16 md:py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-slate-900 mb-2 text-center">About</h2>
+      <div class="w-16 h-1 bg-cyan-600 mx-auto mb-10 rounded"></div>
+      <div class="max-w-4xl mx-auto space-y-6 text-lg text-slate-700 leading-relaxed">
+        <p>
+          I’m a Software Engineering Manager with deep technical roots and a strong focus on people, culture, and business outcomes. I lead high-performing engineering teams that own what they ship — from architecture and delivery through reliability, security, and customer experience.
+        </p>
+        <p>
+          My leadership centers on four pillars: <strong>people development</strong> (regular 1:1s, career planning, expanding ownership, growing emerging tech leaders), <strong>culture</strong> (ownership, accountability, collaboration, continuous improvement), <strong>business alignment</strong> (partnering with Product, QA, DevOps, Operations, and executives so engineering priorities move customer and revenue outcomes), and <strong>delivery</strong> (transparent management of priorities, risks, dependencies, and capacity).
+        </p>
+        <p>
+          Technically I specialize in legacy modernization (including IBM mainframe environments to microservices and cloud-native architectures on AWS), operational excellence (CI/CD, Infrastructure as Code, observability, DevSecOps), cost optimization, and the responsible adoption of AI-assisted engineering practices that improve quality and delivery speed.
+        </p>
+        <p>
+          Domains include eCommerce (CommerceTools, Shopify, Magento), connected devices (AWS IoT), HIPAA-compliant healthcare (HL7, FHIR), and travel. At World Travel Holdings I contributed to the SWAP cruise booking engine powering 50+ consumer brands including CruisesOnly, Orbitz, Priceline, Marriott, and Delta.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Impact Highlights -->
+  <section id="achievements" class="section py-16 md:py-20 bg-slate-100">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-slate-900 mb-2 text-center">Selected Impact</h2>
+      <div class="w-16 h-1 bg-cyan-600 mx-auto mb-12 rounded"></div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="card bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+          <div class="text-3xl font-extrabold text-cyan-700 mb-2">60%</div>
+          <h3 class="font-semibold text-slate-900 mb-2">AWS Cost Reduction</h3>
+          <p class="text-slate-600 text-sm">Right-sized EC2/RDS, optimized DynamoDB & IoT costs, segmented environments, and cleaned up unused resources while maintaining reliability.</p>
+        </div>
+        <div class="card bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+          <div class="text-3xl font-extrabold text-cyan-700 mb-2">12–15</div>
+          <h3 class="font-semibold text-slate-900 mb-2">Engineers Led</h3>
+          <p class="text-slate-600 text-sm">Led eCommerce + DevOps organization for headless platforms across UK/EU and North America; coached, hired, and developed talent.</p>
+        </div>
+        <div class="card bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+          <div class="text-3xl font-extrabold text-cyan-700 mb-2">Java 11 → 21</div>
+          <h3 class="font-semibold text-slate-900 mb-2">Platform Modernization</h3>
+          <p class="text-slate-600 text-sm">Led Corretto 11 → 21 migration and CI/CD modernization (CircleCI, Jenkins, Elastic Beanstalk) with production stability as a non-negotiable.</p>
+        </div>
+        <div class="card bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+          <div class="text-3xl font-extrabold text-cyan-700 mb-2">AI-SDLC</div>
+          <h3 class="font-semibold text-slate-900 mb-2">Responsible AI Adoption</h3>
+          <p class="text-slate-600 text-sm">Championing Claude Code and GitHub Copilot with clear usage guidelines and measurable impact on quality and delivery velocity.</p>
+        </div>
+        <div class="card bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+          <div class="text-3xl font-extrabold text-cyan-700 mb-2">DevSecOps</div>
+          <h3 class="font-semibold text-slate-900 mb-2">Security Integration</h3>
+          <p class="text-slate-600 text-sm">Integrated Veracode SAST/SCA into CircleCI; led CVE/dependency remediation across Spring Boot stack and validated findings against resolved dependency graphs.</p>
+        </div>
+        <div class="card bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+          <div class="text-3xl font-extrabold text-cyan-700 mb-2">50+</div>
+          <h3 class="font-semibold text-slate-900 mb-2">Travel Brands</h3>
+          <p class="text-slate-600 text-sm">Contributed to SWAP cruise booking engine serving major consumer travel brands with full booking lifecycle and A/B experimentation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="section py-16 md:py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-slate-900 mb-2 text-center">Experience</h2>
+      <div class="w-16 h-1 bg-cyan-600 mx-auto mb-12 rounded"></div>
+
+      <div class="space-y-10 relative">
+        <div class="timeline-line" aria-hidden="true"></div>
+        <!-- Molekule Current -->
+        <div class="relative pl-12">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="card bg-slate-50 p-6 rounded-xl border border-slate-100">
+            <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+              <h3 class="text-xl font-bold text-slate-900">Software Engineering Manager</h3>
+              <span class="text-sm font-medium text-cyan-700">Apr 2026 – Present · Remote</span>
+            </div>
+            <p class="text-slate-600 font-medium mb-4">Molekule</p>
+            <p class="text-slate-700 mb-4">Lead engineering for eCommerce and connected-device platforms. Combine people leadership with hands-on technical judgment to modernize systems, improve reliability and security, and tie engineering work to business outcomes.</p>
+            <ul class="space-y-2 text-slate-700 text-sm">
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Lead, coach, and develop engineers and contract resources through 1:1s, feedback, career planning, and expanded ownership</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Build culture of end-to-end ownership of application health, reliability, security, and customer experience</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Partner with Product, QA, DevOps, Operations, and business leaders to align priorities with revenue and operational goals</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Integrated Veracode SAST/SCA into CircleCI (pilot → production); led CVE & dependency remediation across Spring Boot stack</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Led Java microservices modernization (Corretto 11 → 21) and CI/CD pipelines while keeping production stable</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Champion AI-assisted engineering (Claude Code, GitHub Copilot) with usage guidelines and impact tracking</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Manage priorities, risks, dependencies, and capacity with transparent stakeholder reporting; provide architecture and code-review guidance</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Techsila -->
+        <div class="relative pl-12">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="card bg-slate-50 p-6 rounded-xl border border-slate-100">
+            <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+              <h3 class="text-xl font-bold text-slate-900">Engineering Manager | CEO</h3>
+              <span class="text-sm font-medium text-cyan-700">Jan 2025 – Apr 2026 · Boston, MA</span>
+            </div>
+            <p class="text-slate-600 font-medium mb-4">Techsila LLC</p>
+            <p class="text-slate-700 mb-4">Provided software engineering leadership, cloud architecture, and delivery management to U.S. clients through contract engagements. Led 8–10 distributed engineers and vendor resources across concurrent Agile teams.</p>
+            <ul class="space-y-2 text-slate-700 text-sm">
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Built and grew distributed teams: defined roles, interviewed/onboarded, held career-focused 1:1s</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Established engineering standards and delivery metrics (velocity, release quality, defect trends)</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Client work: Molekule (Java 11→21 + CI/CD), Fusion180 (digital/education platforms), Sherpa Auto Transport (logistics/eCommerce), PetExpertise (serverless Stripe→Shopify subscription migration with idempotent Prisma pipeline)</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Drove legacy-to-cloud-native modernization, DevSecOps practices, and AI-assisted development guidelines</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Molekule Fullstack Lead -->
+        <div class="relative pl-12">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="card bg-slate-50 p-6 rounded-xl border border-slate-100">
+            <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+              <h3 class="text-xl font-bold text-slate-900">Fullstack Lead | Software Engineering Manager</h3>
+              <span class="text-sm font-medium text-cyan-700">Jun 2021 – Jan 2025 · San Francisco Bay Area</span>
+            </div>
+            <p class="text-slate-600 font-medium mb-4">Molekule</p>
+            <p class="text-slate-700 mb-4">Led a 12–15 person eCommerce and DevOps engineering organization for customer-facing headless eCommerce platforms (CommerceTools, Magento, Shopify) across UK/EU and North America.</p>
+            <ul class="space-y-2 text-slate-700 text-sm">
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Managed and mentored 12–15 engineers; led two Agile Scrum teams (eCommerce + DevOps); acted as product owner/project manager</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Reduced AWS costs by 60% through right-sizing, optimization, environment segmentation, and cleanup</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Modernized legacy eCommerce to headless microservices architecture on AWS; migrated molekule.com Magento → Shopify (subscriptions + integrations)</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Led NetSuite integration for accurate financial/transaction synchronization</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Built AWS infrastructure as code (CloudFormation): S3, Lambda, Elastic Beanstalk, ECS, SNS/SQS; CI/CD via Jenkins, CircleCI, CodePipeline; CloudFront; New Relic</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Delivered AWS IoT integration for device settings and OTA firmware updates; applied least-privilege and cloud security best practices</li>
+            </ul>
+            <p class="mt-3 text-xs text-slate-500">Tech: Java, Spring Boot, Microservices, Node.js, Vue/Nuxt, AWS, CloudFormation, Jenkins, CircleCI, New Relic, JIRA</p>
+          </div>
+        </div>
+
+        <!-- Foundation Medicine -->
+        <div class="relative pl-12">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="card bg-slate-50 p-6 rounded-xl border border-slate-100">
+            <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+              <h3 class="text-xl font-bold text-slate-900">Senior Software Engineer</h3>
+              <span class="text-sm font-medium text-cyan-700">Jul 2019 – Apr 2021 · Boston, MA</span>
+            </div>
+            <p class="text-slate-600 font-medium mb-4">Foundation Medicine</p>
+            <p class="text-slate-700 mb-4">Designed, developed, and supported customer-facing interfacing applications and internal integrations across medical reporting, billing, CRM, and knowledge-base systems in a HIPAA-regulated environment.</p>
+            <ul class="space-y-2 text-slate-700 text-sm">
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Built interfaces via ActiveMQ, SQL Server, Mirth Connect; implemented microservices with Spring Boot</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Created AWS resources (S3, Lambda, SNS, API Gateway, DynamoDB, SQS) using CloudFormation; set up cross-account S3 access</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Applied data-polling and event-driven patterns across internal products</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Sophos -->
+        <div class="relative pl-12">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="card bg-slate-50 p-6 rounded-xl border border-slate-100">
+            <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+              <h3 class="text-xl font-bold text-slate-900">Senior Software Engineer</h3>
+              <span class="text-sm font-medium text-cyan-700">Nov 2017 – Mar 2019 · Burlington, MA</span>
+            </div>
+            <p class="text-slate-600 font-medium mb-4">Sophos</p>
+            <p class="text-slate-700 mb-4">Contributed to Sophos Central (Admin, Partner, Self-Service) — the integrated security platform for managing endpoint, server, mobile, and related products.</p>
+            <ul class="space-y-2 text-slate-700 text-sm">
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Multifactor authentication (SMS, DUO, Google Authenticator); GDPR compliance work</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Microservices; SNS, AWS Lambda, DynamoDB, SQS, Global DynamoDB</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Earlier roles summary -->
+        <div class="relative pl-12">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="card bg-slate-50 p-6 rounded-xl border border-slate-100">
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Earlier Engineering Roles</h3>
+            <p class="text-slate-600 text-sm mb-4">Instrumentation Laboratory (Werfen) · World Travel Holdings · Ministry of Interior of Qatar · LMKR (Halliburton) · Adaptive Solutions</p>
+            <ul class="space-y-2 text-slate-700 text-sm">
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> <strong>World Travel Holdings</strong> — Designed/implemented functionality for 50+ consumer travel sites on SWAP cruise booking engine; microservices for payment, booking, logging, mileage; cruise-line integrations; A/B testing; mentored juniors</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> <strong>Instrumentation Laboratory</strong> — Backend development for GEM Analyzer critical-care blood gas system (Java, JBoss, JMS, PostgreSQL)</li>
+              <li class="flex gap-2"><span class="text-cyan-600 mt-1">▸</span> Large-scale oilfield data management applications (Halliburton PetroBank, PowerExplorer); asset tracking with RFID; Agile/SCRUM</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section py-16 md:py-20 bg-slate-100">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-slate-900 mb-2 text-center">Skills & Expertise</h2>
+      <div class="w-16 h-1 bg-cyan-600 mx-auto mb-12 rounded"></div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Leadership -->
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+          <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-cyan-600"></span> Leadership & Management
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-pill px-3 py-1 bg-cyan-50 text-cyan-800 text-sm rounded-full">Engineering Leadership</span>
+            <span class="skill-pill px-3 py-1 bg-cyan-50 text-cyan-800 text-sm rounded-full">People Development</span>
+            <span class="skill-pill px-3 py-1 bg-cyan-50 text-cyan-800 text-sm rounded-full">Distributed Teams</span>
+            <span class="skill-pill px-3 py-1 bg-cyan-50 text-cyan-800 text-sm rounded-full">Agile / Scrum</span>
+            <span class="skill-pill px-3 py-1 bg-cyan-50 text-cyan-800 text-sm rounded-full">Hiring & Onboarding</span>
+            <span class="skill-pill px-3 py-1 bg-cyan-50 text-cyan-800 text-sm rounded-full">Performance Management</span>
+            <span class="skill-pill px-3 py-1 bg-cyan-50 text-cyan-800 text-sm rounded-full">Stakeholder Reporting</span>
+            <span class="skill-pill px-3 py-1 bg-cyan-50 text-cyan-800 text-sm rounded-full">Culture Building</span>
+          </div>
+        </div>
+
+        <!-- Architecture & Platforms -->
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+          <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-cyan-600"></span> Architecture & Systems
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Microservices</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Distributed Systems</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Legacy Modernization</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Event-Driven Architecture</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">REST / GraphQL APIs</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">System Design</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Scalability & Reliability</span>
+          </div>
+        </div>
+
+        <!-- Cloud & DevOps -->
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+          <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-cyan-600"></span> Cloud, DevOps & Security
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">AWS (Lambda, ECS, EB, S3, SNS/SQS, DynamoDB, CloudFormation)</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">CI/CD (Jenkins, CircleCI, CodePipeline)</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Infrastructure as Code</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Docker</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Observability (New Relic)</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">DevSecOps / SAST-SCA</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Cost Optimization</span>
+          </div>
+        </div>
+
+        <!-- Languages & Frameworks -->
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+          <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-cyan-600"></span> Languages & Frameworks
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Java / Spring Boot</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Node.js</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Vue / Nuxt</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">REST / GraphQL</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">SQL / NoSQL</span>
+          </div>
+        </div>
+
+        <!-- Domains -->
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+          <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-cyan-600"></span> Domains & Industries
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">eCommerce (CommerceTools, Shopify, Magento)</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Connected Devices / IoT</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Healthcare (HIPAA, HL7, FHIR)</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Travel / Booking Engines</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Security Platforms</span>
+          </div>
+        </div>
+
+        <!-- AI & Practices -->
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+          <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-cyan-600"></span> AI-SDLC & Practices
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Claude Code</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">GitHub Copilot</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">AI Usage Guidelines</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Continuous Delivery</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Technical Debt Management</span>
+            <span class="skill-pill px-3 py-1 bg-slate-100 text-slate-800 text-sm rounded-full">Release Management</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-slate-900 mb-2 text-center">Education</h2>
+      <div class="w-16 h-1 bg-cyan-600 mx-auto mb-10 rounded"></div>
+      <div class="max-w-2xl mx-auto space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 p-5 bg-slate-50 rounded-xl border border-slate-100">
+          <div>
+            <h3 class="font-bold text-slate-900">MS, Computer Science</h3>
+            <p class="text-slate-600">Maharishi University of Management</p>
+          </div>
+          <span class="text-sm font-medium text-cyan-700">2012 – 2014</span>
+        </div>
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 p-5 bg-slate-50 rounded-xl border border-slate-100">
+          <div>
+            <h3 class="font-bold text-slate-900">Bachelor’s Degree, Computer Science</h3>
+            <p class="text-slate-600">Allama Iqbal Open University</p>
+          </div>
+          <span class="text-sm font-medium text-cyan-700">2000 – 2004</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section py-16 md:py-20 bg-slate-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-2">Let’s Connect</h2>
+      <div class="w-16 h-1 bg-cyan-400 mx-auto mb-8 rounded"></div>
+      <p class="text-lg text-slate-300 max-w-xl mx-auto mb-10">
+        Open to senior engineering leadership opportunities — Software Engineering Manager, Project Manager, Tech Lead, or related roles — where I can help build strong teams and scalable systems.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center items-center gap-6 text-lg">
+        <a href="mailto:kamranyounus@gmail.com" class="flex items-center gap-2 text-cyan-300 hover:text-cyan-200 transition font-medium">
+          kamranyounus@gmail.com
+        </a>
+        <span class="hidden sm:inline text-slate-600">|</span>
+        <a href="tel:+19782192308" class="flex items-center gap-2 text-cyan-300 hover:text-cyan-200 transition font-medium">
+          978-219-2308
+        </a>
+        <span class="hidden sm:inline text-slate-600">|</span>
+        <a href="https://www.linkedin.com/in/kamranyounus" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-cyan-300 hover:text-cyan-200 transition font-medium">
+          LinkedIn
+        </a>
+      </div>
+      <p class="mt-8 text-sm text-slate-500">Greater Boston, United States · Remote / Hybrid</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-500 text-center py-6 text-sm">
+    <p>© 2026 Kamran Younus · Software Engineering Manager · Project Manager · Tech Lead</p>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" aria-label="Back to top" class="bg-cyan-700 text-white px-4 py-2 rounded-lg shadow-lg hover:bg-cyan-600 transition text-sm font-medium">
+    ↑ Top
+  </button>
+
+  <script>
+    // Fade-in sections (falls back to showing everything if IntersectionObserver is missing)
+    const sections = document.querySelectorAll('.section');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      sections.forEach(section => observer.observe(section));
+    } else {
+      sections.forEach(section => section.classList.add('visible'));
+    }
+
+    // Mobile menu
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuToggle.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('hidden') === false;
+      menuToggle.setAttribute('aria-expanded', String(open));
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Back to top
+    const backToTop = document.getElementById('back-to-top');
+    const toggleBackToTop = () => backToTop.classList.toggle('show', window.scrollY > 400);
+    window.addEventListener('scroll', toggleBackToTop, { passive: true });
+    toggleBackToTop();
+    backToTop.addEventListener('click', () => {
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    });
+  </script>
+</body>
+</html>
