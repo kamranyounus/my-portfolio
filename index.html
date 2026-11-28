@@ -3,36 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Kamran Younus – Software Engineering Manager | Engineering Leadership, Legacy Modernization, AWS & Cloud-Native, AI-SDLC | Greater Boston">
-  <meta name="keywords" content="Software Engineering Manager, Tech Lead, Engineering Leadership, AWS, Microservices, Java, Spring Boot, AI-SDLC, Distributed Teams, Boston">
-  <title>Kamran Younus | Software Engineering Manager</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+  <meta name="description" content="Kamran Younus – Software Engineering Manager, Project Manager & Tech Lead | Engineering Leadership, Legacy Modernization, AWS & Cloud-Native, AI-SDLC | Greater Boston, United States">
+  <meta name="keywords" content="Software Engineering Manager, Project Manager, Tech Lead, Engineering Leadership, AWS, Microservices, Java, Spring Boot, AI-SDLC, Distributed Teams, Boston, United States">
+  <title>Kamran Younus | Software Engineering Manager · Project Manager · Tech Lead</title>
+  <meta property="og:title" content="Kamran Younus | Software Engineering Manager · Project Manager · Tech Lead">
+  <meta property="og:description" content="Engineering leadership, legacy modernization, AWS & cloud-native, AI-SDLC. Greater Boston, United States.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0f172a">
+  <!-- Tailwind v3: the page uses slate/cyan colours, slate-950 and opacity classes (bg-white/90), none of which exist in Tailwind 2 -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     html { scroll-behavior: smooth; }
     body { font-family: 'Inter', sans-serif; }
-    nav { position: sticky; top: 0; z-index: 50; backdrop-filter: blur(12px); }
+    nav { position: sticky; top: 0; z-index: 50; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+    section[id] { scroll-margin-top: 4.5rem; } /* keep headings clear of the sticky nav */
     .hero {
       background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 45%, #0e7490 100%);
     }
-    .section { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
-    .section.visible { opacity: 1; transform: translateY(0); }
+    /* Only hide sections when JS is running, so content never stays invisible */
+    .js .section { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .js .section.visible { opacity: 1; transform: translateY(0); }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .js .section { opacity: 1; transform: none; transition: none; }
+      .card:hover, .skill-pill:hover { transform: none; }
+    }
     .card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
     .card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12); }
     .skill-pill { transition: all 0.2s ease; }
     .skill-pill:hover { transform: scale(1.05); }
-    .timeline-line { position: absolute; left: 1.25rem; top: 0; bottom: 0; width: 2px; background: #e2e8f0; }
-    .timeline-dot { position: absolute; left: 0.9rem; width: 0.9rem; height: 0.9rem; border-radius: 9999px; background: #0e7490; border: 3px solid #fff; box-shadow: 0 0 0 2px #0e7490; }
-    #back-to-top { position: fixed; bottom: 24px; right: 24px; display: none; z-index: 40; }
-    a:focus, button:focus { outline: 2px solid #0e7490; outline-offset: 2px; }
-    .gradient-text {
-      background: linear-gradient(90deg, #22d3ee, #67e8f9);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
+    .timeline-line { position: absolute; left: calc(1.35rem - 1px); top: 0.5rem; bottom: 0.5rem; width: 2px; background: #e2e8f0; }
+    .timeline-dot { position: absolute; left: 0.9rem; top: 0.4rem; width: 0.9rem; height: 0.9rem; border-radius: 9999px; background: #0e7490; border: 3px solid #fff; box-shadow: 0 0 0 2px #0e7490; }
+    #back-to-top { position: fixed; bottom: 24px; right: 24px; z-index: 40; opacity: 0; pointer-events: none; transition: opacity 0.2s ease; }
+    #back-to-top.show { opacity: 1; pointer-events: auto; }
+    a:focus-visible, button:focus-visible { outline: 2px solid #0e7490; outline-offset: 2px; }
   </style>
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-<body class="bg-slate-50 text-slate-800">
+<body class="bg-slate-50 text-slate-800 antialiased">
 
   <!-- Navigation -->
   <nav class="bg-white/90 border-b border-slate-200 shadow-sm">
@@ -45,17 +56,27 @@
         <a href="#achievements" class="text-slate-600 hover:text-cyan-700 transition">Impact</a>
         <a href="#contact" class="text-slate-600 hover:text-cyan-700 transition">Contact</a>
       </div>
-      <a href="#contact" class="md:hidden text-sm font-semibold text-cyan-700">Contact</a>
+      <button id="menu-toggle" class="md:hidden text-sm font-semibold text-cyan-700 px-2 py-1" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation">Menu ☰</button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white">
+      <div class="max-w-6xl mx-auto px-4 py-2 flex flex-col text-sm font-medium">
+        <a href="#about" class="py-2 text-slate-700 hover:text-cyan-700">About</a>
+        <a href="#experience" class="py-2 text-slate-700 hover:text-cyan-700">Experience</a>
+        <a href="#skills" class="py-2 text-slate-700 hover:text-cyan-700">Skills</a>
+        <a href="#achievements" class="py-2 text-slate-700 hover:text-cyan-700">Impact</a>
+        <a href="#contact" class="py-2 text-slate-700 hover:text-cyan-700">Contact</a>
+      </div>
     </div>
   </nav>
 
   <!-- Hero -->
   <section class="hero text-white py-20 md:py-28">
     <div class="max-w-6xl mx-auto px-4 text-center">
-      <p class="text-cyan-300 font-medium tracking-wide uppercase text-sm mb-3">Greater Boston · Remote-Friendly</p>
-      <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-4 leading-tight">
-        Software Engineering Manager
+      <p class="text-cyan-300 font-medium tracking-wide uppercase text-sm mb-3">Greater Boston, United States · Remote-Friendly</p>
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-3 leading-tight">
+        Kamran Younus
       </h1>
+      <p class="text-xl md:text-3xl font-bold text-cyan-200 mb-5">Software Engineering Manager <span class="text-cyan-400">·</span> Project Manager <span class="text-cyan-400">·</span> Tech Lead</p>
       <p class="text-xl md:text-2xl text-slate-200 font-medium mb-6 max-w-3xl mx-auto">
         Engineering Leadership · People Development · Legacy Modernization · AWS & Cloud-Native · AI-SDLC
       </p>
@@ -142,9 +163,10 @@
       <div class="w-16 h-1 bg-cyan-600 mx-auto mb-12 rounded"></div>
 
       <div class="space-y-10 relative">
+        <div class="timeline-line" aria-hidden="true"></div>
         <!-- Molekule Current -->
         <div class="relative pl-12">
-          <div class="timeline-dot" style="top: 0.4rem;"></div>
+          <div class="timeline-dot" aria-hidden="true"></div>
           <div class="card bg-slate-50 p-6 rounded-xl border border-slate-100">
             <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
               <h3 class="text-xl font-bold text-slate-900">Software Engineering Manager</h3>
@@ -166,7 +188,7 @@
 
         <!-- Techsila -->
         <div class="relative pl-12">
-          <div class="timeline-dot" style="top: 0.4rem;"></div>
+          <div class="timeline-dot" aria-hidden="true"></div>
           <div class="card bg-slate-50 p-6 rounded-xl border border-slate-100">
             <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
               <h3 class="text-xl font-bold text-slate-900">Engineering Manager | CEO</h3>
@@ -185,7 +207,7 @@
 
         <!-- Molekule Fullstack Lead -->
         <div class="relative pl-12">
-          <div class="timeline-dot" style="top: 0.4rem;"></div>
+          <div class="timeline-dot" aria-hidden="true"></div>
           <div class="card bg-slate-50 p-6 rounded-xl border border-slate-100">
             <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
               <h3 class="text-xl font-bold text-slate-900">Fullstack Lead | Software Engineering Manager</h3>
@@ -207,7 +229,7 @@
 
         <!-- Foundation Medicine -->
         <div class="relative pl-12">
-          <div class="timeline-dot" style="top: 0.4rem;"></div>
+          <div class="timeline-dot" aria-hidden="true"></div>
           <div class="card bg-slate-50 p-6 rounded-xl border border-slate-100">
             <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
               <h3 class="text-xl font-bold text-slate-900">Senior Software Engineer</h3>
@@ -225,7 +247,7 @@
 
         <!-- Sophos -->
         <div class="relative pl-12">
-          <div class="timeline-dot" style="top: 0.4rem;"></div>
+          <div class="timeline-dot" aria-hidden="true"></div>
           <div class="card bg-slate-50 p-6 rounded-xl border border-slate-100">
             <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
               <h3 class="text-xl font-bold text-slate-900">Senior Software Engineer</h3>
@@ -242,7 +264,7 @@
 
         <!-- Earlier roles summary -->
         <div class="relative pl-12">
-          <div class="timeline-dot" style="top: 0.4rem;"></div>
+          <div class="timeline-dot" aria-hidden="true"></div>
           <div class="card bg-slate-50 p-6 rounded-xl border border-slate-100">
             <h3 class="text-xl font-bold text-slate-900 mb-2">Earlier Engineering Roles</h3>
             <p class="text-slate-600 text-sm mb-4">Instrumentation Laboratory (Werfen) · World Travel Holdings · Ministry of Interior of Qatar · LMKR (Halliburton) · Adaptive Solutions</p>
@@ -360,7 +382,7 @@
   </section>
 
   <!-- Education -->
-  <section class="section py-16 bg-white">
+  <section id="education" class="section py-16 bg-white">
     <div class="max-w-6xl mx-auto px-4">
       <h2 class="text-3xl font-bold text-slate-900 mb-2 text-center">Education</h2>
       <div class="w-16 h-1 bg-cyan-600 mx-auto mb-10 rounded"></div>
@@ -389,7 +411,7 @@
       <h2 class="text-3xl font-bold mb-2">Let’s Connect</h2>
       <div class="w-16 h-1 bg-cyan-400 mx-auto mb-8 rounded"></div>
       <p class="text-lg text-slate-300 max-w-xl mx-auto mb-10">
-        Open to senior engineering leadership opportunities — Software Engineering Manager, Tech Lead, or related roles — where I can help build strong teams and scalable systems.
+        Open to senior engineering leadership opportunities — Software Engineering Manager, Project Manager, Tech Lead, or related roles — where I can help build strong teams and scalable systems.
       </p>
       <div class="flex flex-col sm:flex-row justify-center items-center gap-6 text-lg">
         <a href="mailto:kamranyounus@gmail.com" class="flex items-center gap-2 text-cyan-300 hover:text-cyan-200 transition font-medium">
@@ -400,43 +422,61 @@
           978-219-2308
         </a>
         <span class="hidden sm:inline text-slate-600">|</span>
-        <a href="https://www.linkedin.com/in/kamranyounus" target="_blank" rel="noopener" class="flex items-center gap-2 text-cyan-300 hover:text-cyan-200 transition font-medium">
+        <a href="https://www.linkedin.com/in/kamranyounus" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-cyan-300 hover:text-cyan-200 transition font-medium">
           LinkedIn
         </a>
       </div>
-      <p class="mt-8 text-sm text-slate-500">Greater Boston · Remote / Hybrid</p>
+      <p class="mt-8 text-sm text-slate-500">Greater Boston, United States · Remote / Hybrid</p>
     </div>
   </section>
 
   <!-- Footer -->
   <footer class="bg-slate-950 text-slate-500 text-center py-6 text-sm">
-    <p>© 2026 Kamran Younus · Software Engineering Manager</p>
+    <p>© 2026 Kamran Younus · Software Engineering Manager · Project Manager · Tech Lead</p>
   </footer>
 
   <!-- Back to Top -->
-  <button id="back-to-top" class="bg-cyan-700 text-white px-4 py-2 rounded-lg shadow-lg hover:bg-cyan-600 transition text-sm font-medium">
+  <button id="back-to-top" aria-label="Back to top" class="bg-cyan-700 text-white px-4 py-2 rounded-lg shadow-lg hover:bg-cyan-600 transition text-sm font-medium">
     ↑ Top
   </button>
 
   <script>
-    // Fade-in sections
+    // Fade-in sections (falls back to showing everything if IntersectionObserver is missing)
     const sections = document.querySelectorAll('.section');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
-      });
-    }, { threshold: 0.08 });
-    sections.forEach(section => observer.observe(section));
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      sections.forEach(section => observer.observe(section));
+    } else {
+      sections.forEach(section => section.classList.add('visible'));
+    }
+
+    // Mobile menu
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuToggle.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('hidden') === false;
+      menuToggle.setAttribute('aria-expanded', String(open));
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    }));
 
     // Back to top
     const backToTop = document.getElementById('back-to-top');
-    window.addEventListener('scroll', () => {
-      backToTop.style.display = window.scrollY > 400 ? 'block' : 'none';
-    });
+    const toggleBackToTop = () => backToTop.classList.toggle('show', window.scrollY > 400);
+    window.addEventListener('scroll', toggleBackToTop, { passive: true });
+    toggleBackToTop();
     backToTop.addEventListener('click', () => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
     });
   </script>
 </body>
